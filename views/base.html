@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{title}}</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div class="brand">Mini HTTP Server</div>
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/api/time">/api/time</a>
+      </nav>
+    </header>
+    <main class="card">
+      {{content}}
+    </main>
+    <footer class="foot">
+      Raw sockets · Routing · Controllers · Templates · Thread pool
+    </footer>
+  </div>
+</body>
+</html>

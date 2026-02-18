@@ -1,0 +1,21 @@
+<h1>{{title}}</h1>
+<p>{{content}}</p>
+<div class="grid">
+  <div class="box">
+    <h3>Try</h3>
+    <ul>
+      <li><code>GET /about</code></li>
+      <li><code>GET /api/time</code></li>
+      <li><code>POST /echo</code> with any body</li>
+      <li><code>GET /static/style.css</code></li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>cURL</h3>
+    <pre>curl -i http://localhost:8080/api/time
+
+curl -i -X POST http://localhost:8080/echo \
+  -H "Content-Type: text/plain" \
+  --data "hello"</pre>
+  </div>
+</div>

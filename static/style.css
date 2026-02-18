@@ -1,0 +1,13 @@
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0b0f14;color:#e8eef6}
+.wrap{max-width:960px;margin:0 auto;padding:24px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.brand{font-weight:700;letter-spacing:.5px}
+.nav a{color:#e8eef6;text-decoration:none;margin-left:12px;opacity:.85}
+.nav a:hover{opacity:1}
+.card{background:#121a24;border:1px solid #1f2a38;border-radius:16px;padding:18px}
+.foot{opacity:.6;margin-top:14px;font-size:13px}
+code,pre{background:#0b0f14;border:1px solid #1f2a38;border-radius:10px;padding:2px 6px}
+pre{padding:10px;overflow:auto}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.box{background:#0f1620;border:1px solid #1f2a38;border-radius:14px;padding:12px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
